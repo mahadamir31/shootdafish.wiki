@@ -1,0 +1,1 @@
+Although we have picked Microstudio to be our game engine of choice, we still run into the issue of onboarding. Most members of the team have not used Microstudio and must first familiarize themselves with the engine prior to beginning development.
