@@ -1,1 +1,0 @@
-For our first sprint, the use case diagram has not changed. We have instead directly implemented the features associated with it. For our first feature, we have play game(). Our second feature is view settings(). Our third feature is ().
